@@ -1,0 +1,33 @@
+@font-face {
+  font-family: 'Monserrat';
+  src: url('./assets/fonts/Montserrat.woff2');
+}
+
+:root{
+  --body_background: black;
+  --body_color: white;
+  --heading_color: #e9f543;
+}
+
+[data-theme="light"]{
+  --body_background: white;
+  --body_color: black;
+  --heading_color: black;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 0.3s ease-in-out;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  background-color: var(--body_background);
+  color: var(--body_color);
+  font-family: 'Monserrat', sans-serif;
+}

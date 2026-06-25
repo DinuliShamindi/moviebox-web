@@ -1,0 +1,56 @@
+.movie_list_header{
+    padding: 10px 30px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:5px;
+}
+
+.movie_list_heading{
+    display:flex;
+    align-items:center;
+    font-size:20px;
+    color:var(--heading_color);
+}
+
+.movie_list_fs{
+    display:flex;
+    align-items:center;
+}
+
+.movie_filter{
+    display:flex;
+    align-items:center;
+    list-style:none;
+    font-size:18px;
+}
+
+.movie_filter_item{
+    display:flex;
+    align-items:center;
+    padding:5px 10px;
+    cursor:pointer;
+}
+
+.movie_filter_item.active{
+    border-bottom:1px solid #e9f543;
+    font-weight:600;
+}
+
+.movie_sorting{
+    border:none;
+    outline:none;
+    border-radius: 5px;
+    font-size:16px;
+    font-weight:500;
+    font-family:inherit;
+    height:30px;
+    padding:0 5px;
+    margin: 0 10px;
+}
+
+.movie_cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-evenly;
+}
