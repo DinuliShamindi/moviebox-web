@@ -1,16 +1,30 @@
-# React + Vite
+# MovieBox 🎬
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+MovieBox is a movie browsing web application built with React and Vite. It allows users to explore movies from different categories, filter them by rating, sort them by release date or rating, and switch between light and dark themes.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🎥 Browse Popular Movies
+- ⭐ Browse Top Rated Movies
+- 📅 Browse Upcoming Movies
+- 🔍 Filter movies by rating
+- ↕️ Sort movies by:
+  - Release Date
+  - Rating
+  - Ascending / Descending order
+- 🌙 Dark Mode / Light Mode
+- 🧭 Quick navigation between sections
+- 📱 Responsive layout
 
-## React Compiler
+## Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript (ES6+)
+- CSS3
+- Lodash
+- TMDB API (The Movie Database)
 
-## Expanding the ESLint configuration
+## Live Demo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
