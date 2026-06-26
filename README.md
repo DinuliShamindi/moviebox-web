@@ -25,6 +25,11 @@ MovieBox is a movie browsing web application built with React and Vite. It allow
 - Lodash
 - TMDB API (The Movie Database)
 
-## Live Demo
+## Demo ScreenShots
+
+<p align="center">
+  <img src="Screenshot 2026-06-25 235917.png" width="300" />
+  <img src="Screenshot 2026-06-25 235854.png" width="300" />
+</p>
 
 
